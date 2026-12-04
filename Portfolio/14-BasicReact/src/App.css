@@ -1,0 +1,150 @@
+.app {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 30px 20px;
+}
+
+.app h1 {
+  text-align: center;
+  margin-bottom: 30px;
+}
+
+.movie-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(230px, 1fr));
+  gap: 20px;
+}
+
+.movie-card {
+  background-color: #ffffff;
+  border: 3px solid #dddddd;
+  border-radius: 10px;
+  overflow: hidden;
+  transition: border-color 0.2s;
+}
+
+.movie-image {
+  display: block;
+  width: 100%;
+  height: 320px;
+  transition: background-color 0.2s;
+}
+
+.movie-body {
+  padding: 15px;
+}
+
+.movie-body h2 {
+  margin: 0 0 5px;
+  font-size: 20px;
+}
+
+.year {
+  margin: 0 0 12px;
+  color: #666666;
+}
+
+.more-button {
+  padding: 8px 14px;
+  border: none;
+  border-radius: 5px;
+  background-color: #222222;
+  color: #ffffff;
+  cursor: pointer;
+}
+
+.votes {
+  display: flex;
+  gap: 10px;
+  margin-top: 12px;
+}
+
+.votes button {
+  flex: 1;
+  padding: 8px;
+  border: 1px solid #cccccc;
+  border-radius: 5px;
+  background-color: #fafafa;
+  cursor: pointer;
+}
+
+.movie-detail {
+  margin-top: 40px;
+  padding: 25px;
+  border-radius: 10px;
+  background-color: #ffffff;
+}
+
+.character {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 25px;
+  margin-top: 20px;
+}
+
+.character-image {
+  width: 300px;
+  max-width: 100%;
+  border-radius: 8px;
+}
+
+.character-info {
+  flex: 1;
+  min-width: 250px;
+}
+
+.character-info h3 {
+  margin-top: 0;
+}
+
+.affiliation {
+  font-weight: bold;
+  color: #666666;
+}
+
+.comments {
+  margin-top: 30px;
+}
+
+.comment {
+  padding: 10px 0;
+  border-bottom: 1px solid #dddddd;
+}
+
+.comment h4 {
+  margin: 0 0 5px;
+}
+
+.comment p {
+  margin: 0;
+}
+
+.comment-form {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  max-width: 500px;
+  margin-top: 25px;
+}
+
+.comment-form input,
+.comment-form textarea {
+  padding: 10px;
+  border: 1px solid #cccccc;
+  border-radius: 5px;
+}
+
+.comment-form textarea {
+  min-height: 90px;
+  resize: vertical;
+}
+
+.comment-form button {
+  align-self: flex-start;
+  padding: 10px 16px;
+  border: none;
+  border-radius: 5px;
+  background-color: #222222;
+  color: #ffffff;
+  cursor: pointer;
+}
